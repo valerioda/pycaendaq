@@ -6,7 +6,7 @@ general_settings:
   buffer_size: 500
   interval_stats: 2000
   iolevel: TTL
-  acqtriggersource: ITLA #TrgIn #ITLB #
+  acqtriggersource: ITLB #TrgIn #ITLB #
   busyinsource: SIN
   entriggeroverlap: False
   itlaenretrigger: False
@@ -20,7 +20,7 @@ general_settings:
 channel_settings:
   group1:
     channels: "0..3"
-    chenable: True
+    chenable: False
     chsupprsamplesoverthreshold: 1
     chsupprthr: 0
     dcoffset: 10
@@ -34,7 +34,7 @@ channel_settings:
     triggerthrmode: Relative
   group2:
     channels: "16"
-    chenable: False
+    chenable: True
     chsupprsamplesoverthreshold: 1
     chsupprthr: 0
     dcoffset: 80

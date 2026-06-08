@@ -1,12 +1,13 @@
 general_settings:
   max_file_size_mb: 100
-  buffer_size: 500
-  interval_stats: 500
+  buffer_size: 2000
+  interval_stats: 5000
+  temperature_period: 5.0
   globaltriggersource: ITLA # (STRING) [['TrgIn','P0','TestPulse','UserTrg','SwTrg','LVDS','ITLA','ITLB','ITLA_AND_ITLB','ITLA_OR_ITLB','EncodedClkIn','GPIO']]
   iolevel: TTL
   startsource: SWcmd
   itlagatewidth: 0
-  itlamainlogic: AND
+  itlamainlogic: OR
   itlamajoritylev: 1
   itlamask: 0x003
   itlapairlogic: NONE
@@ -29,8 +30,8 @@ channel_settings:
     chrecordlengths: 2000 # [From 4 to 8100, steps of 4]
     dcoffset: 10
     pulsepolarity: Positive
-    triggerthr: 5
-    selftriggerwidth: 16
+    triggerthr: 200
+    selftriggerwidth: 64
     timefilterretriggerguards: 0
     timefilterrisetimes: 80
     eventtriggersource: GlobalTriggerSource # (STRING) [['Disabled', 'Ch64Trigger', 'ChSelfTrigger', 'SwTrg', 'TRGIN', 'GlobalTriggerSource', 'LVDS', 'ITLA', 'ITLB']] Defines the trigger source for the Time-Energy Events
