@@ -30,7 +30,7 @@ channel_settings:
     selftriggeredge: RISE
     selftriggerwidth: 2
     signaloffset: 0
-    triggerthr: 200
+    triggerthr: 800
     triggerthrmode: Relative
   group2:
     channels: "16"
@@ -44,5 +44,5 @@ channel_settings:
     selftriggeredge: FALL
     selftriggerwidth: 2
     signaloffset: 0
-    triggerthr: -800
+    triggerthr: -1200
     triggerthrmode: Relative
