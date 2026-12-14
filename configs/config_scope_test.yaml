@@ -44,5 +44,5 @@ channel_settings:
     selftriggeredge: FALL
     selftriggerwidth: 2
     signaloffset: 0
-    triggerthr: -1200
+    triggerthr: -800
     triggerthrmode: Relative
