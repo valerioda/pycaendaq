@@ -1,0 +1,24 @@
+nohup: ignoring input
+[2026-11-10 11:36:03 CET] Avvio r127
+[2026-11-10 12:36:04 CET] Terminata r127
+Prossima acquisizione: r128, 2026-11-10 23:36:03 CET (39599 secondi di attesa)
+[2026-11-10 23:36:03 CET] Avvio r128
+[2026-11-11 00:36:04 CET] Terminata r128
+Prossima acquisizione: r129, 2026-11-11 11:36:03 CET (39599 secondi di attesa)
+[2026-11-11 11:36:03 CET] Avvio r129
+[2026-11-11 12:36:04 CET] Terminata r129
+Prossima acquisizione: r130, 2026-11-11 23:36:03 CET (39599 secondi di attesa)
+[2026-11-11 23:36:03 CET] Avvio r130
+[2026-11-12 00:36:05 CET] Terminata r130
+Prossima acquisizione: r131, 2026-11-12 11:36:03 CET (39598 secondi di attesa)
+[2026-11-12 11:36:03 CET] Avvio r131
+[2026-11-12 12:36:05 CET] Terminata r131
+Prossima acquisizione: r132, 2026-11-12 23:36:03 CET (39598 secondi di attesa)
+[2026-11-12 23:36:03 CET] Avvio r132
+[2026-11-13 00:36:04 CET] Terminata r132
+Prossima acquisizione: r133, 2026-11-13 11:36:03 CET (39599 secondi di attesa)
+[2026-11-13 11:36:03 CET] Avvio r133
+[2026-11-13 12:36:04 CET] Terminata r133
+Prossima acquisizione: r134, 2026-11-13 23:36:03 CET (39599 secondi di attesa)
+[2026-11-13 23:36:04 CET] Avvio r134
+ERRORE in r134: controlla /media/lyno/Data/data/test10_nov26/r134/daq.out; interrompo.
